@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.cursor/
+data/
+open_source_actors_summary.csv
+
